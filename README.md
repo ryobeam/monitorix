@@ -25,6 +25,12 @@ Once the container is running, you can access the Monitorix web interface by def
 
 Monitorix configuration files should be placed in the following directory:
 
+## Access
+
+http://{IP Address}:18080/monitorix
+
+**Monitorix is absolutely necessary as the last step.**
+
 ### Adding Custom Configuration Files
 
 * Place your custom configuration files (e.g., `custom.conf`) inside the **`conf.d/`** directory.
